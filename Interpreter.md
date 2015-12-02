@@ -54,6 +54,8 @@ Swordio is provided as a Node package. This can be installed locally for a Node 
 npm install swordio --save
 ```
 
+### Example
+
 The `swordio` package contains various classes and objects that are useful for advanced usage, as well as a few functions for simple execution. Below is a simple example showing how to run code read from a file. For more information, see the [[Library Documentation]].
 
 ```js
