@@ -59,3 +59,24 @@ Arcsine | `$` | Pops the top value from the enemies stack, finds the result of `
 Arcosine | `%` | Pops the top value from the enemies stack, finds the result of `acos(value)`, and places it in the enemies current location. The enemy is then moved forwards.
 Arctangent | `&` | Pops the top value from the enemies stack, finds the result of `atan(value)`, and places it in the enemies current location. The enemy is then moved forwards.
 Nuclear Bomb | `?` | Annihilates all enemies currently on the map, thus ending the program.
+
+## Enemy Types
+
+Enemy types determine the behaviour of enemies when they are spawned, when they move (for some), and when they enter the castle. It is worth noting that enemies with a type that is not implemented will simply behave as a 'dummy' enemy (that is, they won't contain anything in their stack on spawning, will move forward normally, and will do nothing when entering the castle).
+
+Enemy types are implementation-specific - that is, different interpreters may have a different set of enemy types.
+
+The 'official' Javascript interpreter currently has the following types implemented:
+
+Name | Character | Behaviour
+-----|-----------|----------
+Print ASCII | `a` | When entering the castle, adds 32 to each number in the enemies stack, and then prints them in order from bottom to top.
+Print Number | `b` | When entering the castle, prints each item in the enemies stack as a number separated by spaces, in order from bottom to top.
+ASCII Input | `c` | Contains the given input as ASCII values in the stack minus 32 when spawned, where the first character is the bottom-most number, and the last character is the top-most number. Does nothing when entering the castle.
+Number Input | `d` | Contains the given numerical inputs as values in the stack when spawned, where the first input is the bottom-most number, and the last input is the top-most number. Does nothing when entering the castle.
+Random | `e` | Contains a random number between 0 and 1 in the stack when spawned. Does nothing when entering the castle.
+Pi | `f` | Contains $\pi$ in the stack when spawned. Does nothing when entering the castle.
+E | `g` | Contains $e$ in the stack when spawned. Does nothing when entering the castle.
+Phi | `h` | Contains $\phi$ (the golden ratio) as the only item in the stack. Does nothing when entering the castle.
+Dummy | `i` | Contains nothing on spawn, does nothing when entering the castle.
+Destructor | `j` | Replaces any cell in its path with grass before interacting with it. Does nothing when entering the castle.
