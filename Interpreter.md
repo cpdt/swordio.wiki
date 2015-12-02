@@ -4,7 +4,7 @@ The 'official' Swordio interpreter is written in Javascript, allowing it to run 
 
 ### Installation
 
-In order to run Swordio over the command-line, you need to install Swordio globally from [NPM](https://www.npmjs.com/), after you've installed [Node](https://nodejs.org/).
+In order to run Swordio on the command-line, you must install Swordio globally from [NPM](https://www.npmjs.com/), after you've installed [Node](https://nodejs.org/).
 
 ```bash
 npm install swordio -g
