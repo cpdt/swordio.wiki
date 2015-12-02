@@ -75,8 +75,8 @@ Print Number | `b` | When entering the castle, prints each item in the enemies s
 ASCII Input | `c` | Contains the given input as ASCII values in the stack minus 32 when spawned, where the first character is the bottom-most number, and the last character is the top-most number. Does nothing when entering the castle.
 Number Input | `d` | Contains the given numerical inputs as values in the stack when spawned, where the first input is the bottom-most number, and the last input is the top-most number. Does nothing when entering the castle.
 Random | `e` | Contains a random number between 0 and 1 in the stack when spawned. Does nothing when entering the castle.
-Pi | `f` | Contains $\pi$ in the stack when spawned. Does nothing when entering the castle.
-E | `g` | Contains $e$ in the stack when spawned. Does nothing when entering the castle.
-Phi | `h` | Contains $\phi$ (the golden ratio) as the only item in the stack. Does nothing when entering the castle.
+Pi | `f` | Contains π in the stack when spawned. Does nothing when entering the castle.
+E | `g` | Contains _e_ in the stack when spawned. Does nothing when entering the castle.
+Phi | `h` | Contains ϕ (the golden ratio) as the only item in the stack. Does nothing when entering the castle.
 Dummy | `i` | Contains nothing on spawn, does nothing when entering the castle.
 Destructor | `j` | Replaces any cell in its path with grass before interacting with it. Does nothing when entering the castle.
